@@ -20,6 +20,7 @@ hs_err_pid*
 
 # IntelliJ IDEA stuff
 .idea/
+.bsp/
 /out/
 /project/build.properties
 
